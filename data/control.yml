@@ -29,6 +29,9 @@ sections:
       - name: IronPLC
         url: https://github.com/ironplc/ironplc
         description: IEC 61131-3 compiler, runtime and VS Code extension written in Rust for off-the-shelf hardware.
+      - name: Awlsim
+        url: https://github.com/mbuesch/awlsim
+        description: Soft PLC and simulator that runs Siemens STEP 7 AWL/STL and FUP programs in Python, with hardware modules for Raspberry Pi and PROFIBUS.
   - title: IEC 61131-3 Tooling
     items:
       - name: MATIEC
@@ -120,3 +123,6 @@ sections:
       - name: linuxcnc-grpc
         url: https://github.com/dougcalobrisi/linuxcnc-grpc
         description: Network API for LinuxCNC, a gRPC server that streams machine status and accepts commands, with Python, Go, Node.js and Rust clients.
+      - name: SRCI Client PLC
+        url: https://github.com/ThorstenBrach/SRCI_CLIENT_PLC
+        description: IEC 61131-3 library for TwinCAT 3 and CODESYS that implements the PLC side of the PI Standard Robot Command Interface.

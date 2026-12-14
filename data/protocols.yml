@@ -16,6 +16,9 @@ sections:
       - name: FluentModbus
         url: https://github.com/Apollo3zehn/FluentModbus
         description: Lightweight Modbus TCP and RTU client and server for .NET.
+      - name: EasyModbusTCP.NET
+        url: https://github.com/rossmann-engineering/EasyModbusTCP.NET
+        description: Modbus TCP, UDP and RTU client and server library for .NET, with an example client and a server simulator.
       - name: simonvetter/modbus
         url: https://github.com/simonvetter/modbus
         description: Go Modbus client and server supporting RTU, TCP, TCP over TLS and RTU over TCP or UDP.
@@ -37,6 +40,9 @@ sections:
       - name: ArduinoModbus
         url: https://github.com/arduino-libraries/ArduinoModbus
         description: Arduino library for Modbus RTU and TCP clients and servers on Arduino boards.
+      - name: nanoMODBUS
+        url: https://github.com/debevv/nanoMODBUS
+        description: Compact, dependency-free C library for Modbus RTU and TCP clients and servers on microcontrollers.
       - name: Modbus-STM32-HAL-FreeRTOS
         url: https://github.com/alejoseb/Modbus-STM32-HAL-FreeRTOS
         description: Modbus RTU and TCP master and slave library for STM32 microcontrollers using the Cube HAL and FreeRTOS.

@@ -63,6 +63,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 
 - [ArduinoModbus](https://github.com/arduino-libraries/ArduinoModbus) - Arduino library for Modbus RTU and TCP clients and servers on Arduino boards.
 - [digitalpetri modbus](https://github.com/digitalpetri/modbus) - Java 17+ library for Modbus TCP, Modbus TCP Security and Modbus RTU over serial or TCP.
+- [EasyModbusTCP.NET](https://github.com/rossmann-engineering/EasyModbusTCP.NET) - Modbus TCP, UDP and RTU client and server library for .NET, with an example client and a server simulator.
 - [FluentModbus](https://github.com/Apollo3zehn/FluentModbus) - Lightweight Modbus TCP and RTU client and server for .NET.
 - [j2mod](https://github.com/steveohara/j2mod) - Java Modbus library with master and slave support over TCP, UDP and serial lines.
 - [libmodbus](https://github.com/stephane/libmodbus) - Portable C library for Modbus RTU and TCP masters and slaves on Linux, macOS, FreeBSD and Windows.
@@ -74,6 +75,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [ModbusTools](https://github.com/serhmarch/ModbusTools) - Cross-platform GUI client and server simulators for Modbus TCP, UDP, RTU and ASCII.
 - [Modbux](https://github.com/ploxc/modbux) - Desktop Modbus client and server simulator for Windows, macOS and Linux over TCP, RTU and RTU over TCP.
 - [modpoll](https://github.com/top-maker/modpoll) - Command-line Modbus poller that logs readings or forwards them to an MQTT broker, usable as a Modbus-to-MQTT gateway.
+- [nanoMODBUS](https://github.com/debevv/nanoMODBUS) - Compact, dependency-free C library for Modbus RTU and TCP clients and servers on microcontrollers.
 - [NModbus](https://github.com/NModbus/NModbus) - C# implementation of Modbus masters and slaves over serial RTU and ASCII, TCP and UDP.
 - [node-red-contrib-modbus](https://github.com/BiancoRoyal/node-red-contrib-modbus) - Node-RED nodes for reading and writing Modbus TCP and serial devices.
 - [Open ModScan](https://github.com/sanny32/OpenModScan) - Free Modbus master utility for Windows and Linux that polls RTU, ASCII and TCP devices and shows registers in a grid.
@@ -250,6 +252,7 @@ _Soft PLCs, IEC 61131-3 and IEC 61499 tooling, motion control, CNC and industria
 
 ### PLC Runtimes and IDEs
 
+- [Awlsim](https://github.com/mbuesch/awlsim) - Soft PLC and simulator that runs Siemens STEP 7 AWL/STL and FUP programs in Python, with hardware modules for Raspberry Pi and PROFIBUS.
 - [Beremiz](https://github.com/beremiz/beremiz) - Integrated IEC 61131-3 development environment and soft PLC runtime for machine automation, built on the MATIEC compiler.
 - [CODESYS](https://www.codesys.com/) `Commercial` - Vendor-independent IEC 61131-3 development system and soft PLC runtime used by hundreds of controller manufacturers.
 - [Eclipse 4diac FORTE](https://github.com/eclipse-4diac/4diac-forte) - Small, portable IEC 61499 runtime environment for embedded controllers and PCs, programmed from 4diac IDE.
@@ -291,6 +294,7 @@ _Soft PLCs, IEC 61131-3 and IEC 61499 tooling, motion control, CNC and industria
 - [ROS-Industrial](https://rosindustrial.org/) - Open source project that extends ROS to industrial robots and manufacturing, with drivers, planners and training.
 - [ros2_control](https://github.com/ros-controls/ros2_control) - Hardware abstraction and real-time controller framework for robots and actuators in ROS 2.
 - [Ruckig](https://github.com/pantor/ruckig) - Real-time, jerk-limited, time-optimal trajectory generation library for robots and machines, in C++ and Python.
+- [SRCI Client PLC](https://github.com/ThorstenBrach/SRCI_CLIENT_PLC) - IEC 61131-3 library for TwinCAT 3 and CODESYS that implements the PLC side of the PI Standard Robot Command Interface.
 - [Tesseract](https://github.com/tesseract-robotics/tesseract) - Lightweight motion planning framework for industrial robot applications, with a ROS-agnostic core and Python bindings.
 - [Universal Robots ROS 2 Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver) - Official ROS 2 driver for Universal Robots CB3 and e-Series collaborative arms.
 
@@ -376,6 +380,7 @@ _Storing, modeling and simulating plant data._
 - [Eclipse BaSyx Go Components](https://github.com/eclipse-basyx/basyx-go-components) - Ready-to-run Go implementations of the Asset Administration Shell Part 2 API servers, shipped as Docker images.
 - [Eclipse BaSyx Java Server SDK](https://github.com/eclipse-basyx/basyx-java-server-sdk) - Java server and client SDK for Asset Administration Shell V3 repositories, registries and submodel services.
 - [Eclipse BaSyx Python SDK](https://github.com/eclipse-basyx/basyx-python-sdk) - Python library to create, serialize and serve Asset Administration Shells and submodels.
+- [Eclipse Mnestix Browser](https://github.com/eclipse-mnestix/mnestix-browser) - Web application to browse, create and compare Asset Administration Shells and submodels from AAS repositories and registries.
 - [Eclipse Semantic Modeling Framework SDK](https://github.com/eclipse-esmf/esmf-sdk) - Java SDK and CLI for SAMM aspect models, generating code, JSON schemas, documentation and AAS submodels from them.
 - [FA³ST Service](https://github.com/FraunhoferIOSB/FAAAST-Service) - Java implementation of an Asset Administration Shell server from Fraunhofer IOSB, with OPC UA and MQTT endpoints and asset connectors.
 - [Manufacturing Ontologies](https://github.com/digitaltwinconsortium/ManufacturingOntologies) - ISA-95 manufacturing ontology expressed as W3C Web of Things descriptions, with a reference solution that feeds it from OPC UA.
@@ -421,11 +426,10 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 
 ### AI Agents and LLMs for OT
 
-- [AssetOpsBench](https://github.com/IBM/AssetOpsBench) - IBM benchmark and framework for building and evaluating AI agents on industrial asset operations and maintenance tasks.
+- [AssetOpsBench](https://github.com/ibm-opensource/AssetOpsBench) - IBM benchmark and framework for building and evaluating AI agents on industrial asset operations and maintenance tasks.
 - [AutoPLC](https://github.com/cangkui/AutoPLC) - Research framework and benchmarks for generating vendor-specific IEC 61131-3 Structured Text with LLMs.
 - [kukapay OPC UA MCP](https://github.com/kukapay/opcua-mcp) - Python MCP server with tools to read, write and browse nodes on an OPC UA server.
 - [Modbus MCP Server](https://github.com/ezhuk/modbus-mcp) - Python MCP server that reads and writes Modbus registers and coils, with devices named by host, port and unit.
-- [OPC UA MCP Server](https://github.com/IndustriAgents/OPCUA-MCP) - MCP server that lets AI agents browse, read and subscribe to OPC UA servers, read-only unless writes are explicitly allowed.
 - [Proxus Industrial MCP Server](https://github.com/proxus-io/proxus-mcp) - Read-only Modbus TCP and OPC UA access for AI agents through MCP, shipped as a single Native AOT binary.
 - [S7 MCP Bridge](https://github.com/cadugrillo/s7-mcp-bridge) - MCP server that connects AI agents to Siemens S7-1200 and S7-1500 PLCs through their web API.
 - [TwinCAT MCP Server](https://github.com/eponce00/twincat-mcp) - MCP server for TwinCAT projects that builds, deploys, runs TcUnit tests and reads PLC data over ADS.

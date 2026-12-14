@@ -52,6 +52,9 @@ sections:
       - name: Eclipse BaSyx AAS Web UI
         url: https://github.com/eclipse-basyx/basyx-aas-web-ui
         description: Web interface to browse, edit and visualize Asset Administration Shells on any server that implements the AAS API.
+      - name: Eclipse Mnestix Browser
+        url: https://github.com/eclipse-mnestix/mnestix-browser
+        description: Web application to browse, create and compare Asset Administration Shells and submodels from AAS repositories and registries.
       - name: AASX Package Explorer
         url: https://github.com/eclipse-aaspe/package-explorer
         description: Windows viewer and editor for AASX packages, the file format of the Asset Administration Shell.

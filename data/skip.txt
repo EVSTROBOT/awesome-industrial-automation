@@ -57,3 +57,8 @@ nikonikoCW/Meteor3DEditor
 selmux/Alhasawi-ICS-OT-Security-projetcs
 therealMRBK/NextFloor
 Traeger-GmbH/opcuanet-samples
+SackOfHacks/ICS-PCAP-Challenges
+AirsupHQ/factory-skill
+mbzuai-nlp/ChemLab-Assets
+cv-rmvl/rmvl
+s-pms/SPMS-Web
