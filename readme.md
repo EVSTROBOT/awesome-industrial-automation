@@ -428,10 +428,13 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 
 - [AssetOpsBench](https://github.com/ibm-opensource/AssetOpsBench) - IBM benchmark and framework for building and evaluating AI agents on industrial asset operations and maintenance tasks.
 - [AutoPLC](https://github.com/cangkui/AutoPLC) - Research framework and benchmarks for generating vendor-specific IEC 61131-3 Structured Text with LLMs.
+- [CODESYS MCP Toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) - MCP server that edits, compiles and tests Structured Text in CODESYS V3.5 projects through a live CODESYS session and its simulator.
 - [kukapay OPC UA MCP](https://github.com/kukapay/opcua-mcp) - Python MCP server with tools to read, write and browse nodes on an OPC UA server.
 - [Modbus MCP Server](https://github.com/ezhuk/modbus-mcp) - Python MCP server that reads and writes Modbus registers and coils, with devices named by host, port and unit.
+- [Predictive Maintenance MCP](https://github.com/LGDiMaggio/predictive-maintenance-mcp) - MCP server for vibration diagnostics with bearing fault checks and ISO 10816 severity zones, refusing answers when inputs are missing.
 - [Proxus Industrial MCP Server](https://github.com/proxus-io/proxus-mcp) - Read-only Modbus TCP and OPC UA access for AI agents through MCP, shipped as a single Native AOT binary.
 - [S7 MCP Bridge](https://github.com/cadugrillo/s7-mcp-bridge) - MCP server that connects AI agents to Siemens S7-1200 and S7-1500 PLCs through their web API.
+- [TIA Portal MCP Server](https://github.com/Czarnak/tia-portal-mcp) - MCP server for Siemens TIA Portal V21 that reads and, in guarded modes, edits PLC blocks, tags, hardware and WinCC Unified HMI through Openness.
 - [TwinCAT MCP Server](https://github.com/eponce00/twincat-mcp) - MCP server for TwinCAT projects that builds, deploys, runs TcUnit tests and reads PLC data over ADS.
 
 ### Datasets
@@ -441,7 +444,7 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 - [CWRU Bearing Data Center](https://engineering.case.edu/bearingdatacenter) - Vibration data from healthy and seeded-fault ball bearings at Case Western Reserve University, a standard fault diagnosis benchmark.
 - [MIMII](https://zenodo.org/records/3384388) - Sound recordings of normal and malfunctioning valves, pumps, fans and slide rails from Hitachi.
 - [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) - Images of industrial objects and textures with pixel-level defect annotations for unsupervised anomaly detection.
-- [NASA PCoE Data Set Repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) - Run-to-failure prognostics data, including the C-MAPSS turbofan, bearing, battery and milling sets.
+- [NASA PCoE Data Set Repository](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/) - Run-to-failure prognostics data, including the C-MAPSS turbofan, bearing, battery and milling sets.
 - [Paderborn Bearing DataCenter](https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter) - Motor current and vibration data from bearings with artificial and real damage, recorded at Paderborn University.
 - [PdMData](https://github.com/kokikwbt/predictive-maintenance) - Python toolkit that downloads, loads and plots public predictive maintenance datasets such as C-MAPSS and IMS through one API.
 - [SECOM](https://archive.ics.uci.edu/dataset/179/secom) - Semiconductor production line sensor readings labeled pass or fail, a common feature selection benchmark.
