@@ -62,3 +62,12 @@ AirsupHQ/factory-skill
 mbzuai-nlp/ChemLab-Assets
 cv-rmvl/rmvl
 s-pms/SPMS-Web
+bytecool2/hofa-iq-series
+tendaicastillo2005/siemens-tecnomatix-2026
+jacquelinegonzalez09/siemens-solid-edge
+omkarruiz/siemens-solid-edge-2024
+ethannguyen45/siemens-xpedition
+Devzhu1987/siemens-wincc
+triosniolin/ha-priority
+JayaSaiKishanChapparam/altara
+mohammadrezwankhan/datacenter-twin-lab

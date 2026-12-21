@@ -31,6 +31,9 @@ sections:
       - name: Labshock
         url: https://github.com/zakharb/labshock
         description: Docker-based OT cyber range with SCADA, PLC, engineering workstation and DMZ for practicing attacks and detection in isolation.
+      - name: CybICS
+        url: https://github.com/CybICS-lab/CybICS
+        description: ICS security training plant with PLC, HMI and physical process that runs in Docker or on a Raspberry Pi board, with guided attack and defense exercises.
       - name: ICS-Security-Tools
         url: https://github.com/ITI/ICS-Security-Tools
         description: Collection of tools, protocol references, PCAPs and tips for exploring ICS security, from the University of Illinois ITI.

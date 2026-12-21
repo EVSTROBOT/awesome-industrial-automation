@@ -72,6 +72,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [Modbus Register Maps](https://github.com/proxus-io/modbus-register-maps) - Machine-readable YAML register maps for energy meters, inverters and drives, with address, data type, byte order, unit and scale.
 - [modbus-serial](https://github.com/yaacov/node-modbus-serial) - Pure JavaScript Modbus RTU and TCP client and server for Node.js.
 - [Modbus-STM32-HAL-FreeRTOS](https://github.com/alejoseb/Modbus-STM32-HAL-FreeRTOS) - Modbus RTU and TCP master and slave library for STM32 microcontrollers using the Cube HAL and FreeRTOS.
+- [ModbusLens](https://github.com/CraftParking/ModbusLens) - Desktop Modbus TCP, RTU and ASCII client with multi-device monitoring, network discovery and diagnostics.
 - [ModbusTools](https://github.com/serhmarch/ModbusTools) - Cross-platform GUI client and server simulators for Modbus TCP, UDP, RTU and ASCII.
 - [Modbux](https://github.com/ploxc/modbux) - Desktop Modbus client and server simulator for Windows, macOS and Linux over TCP, RTU and RTU over TCP.
 - [modpoll](https://github.com/top-maker/modpoll) - Command-line Modbus poller that logs readings or forwards them to an MQTT broker, usable as a Modbus-to-MQTT gateway.
@@ -83,6 +84,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [rodbus](https://github.com/stepfunc/rodbus) - Modbus library written in Rust with bindings for C, C++, .NET and Java.
 - [simonvetter/modbus](https://github.com/simonvetter/modbus) - Go Modbus client and server supporting RTU, TCP, TCP over TLS and RTU over TCP or UDP.
 - [tokio-modbus](https://github.com/slowtec/tokio-modbus) - Asynchronous Modbus RTU and TCP client and server for Rust, built on Tokio.
+- [Wu.CommTool](https://github.com/Monika1313/Wu.CommTool) - Windows debugging tool for Modbus RTU and TCP frames, device search and register monitoring, with a built-in MQTT server and client.
 
 ### OPC UA
 
@@ -206,6 +208,7 @@ _Gateways, brokers and platforms that move plant data from machines to the syste
 - [EdgeX Foundry](https://github.com/edgexfoundry/edgex-go) - Vendor-neutral microservice framework for edge data collection, with device services for Modbus, BACnet, MQTT and more.
 - [Fledge](https://github.com/fledge-iot/fledge) - Edge platform that collects, processes and forwards sensor and machine data through pluggable south and north services.
 - [FlowFuse](https://github.com/FlowFuse/flowfuse) - Platform for deploying, managing and scaling Node-RED instances across edge devices and teams.
+- [Frankenstein Automation Gateway](https://github.com/vogler75/automation-gateway) - Gateway that connects OPC UA servers, PLC4X devices and MQTT brokers, serves the values over GraphQL, MQTT and OPC UA and logs changes to databases and Kafka.
 - [FreeIOE](https://github.com/freeioe/freeioe) - Lua edge computing framework for industrial gateways, with example apps for Modbus, OPC UA, S7, EtherNet/IP, Melsec and Fanuc Focas.
 - [HiveMQ Edge](https://github.com/hivemq/hivemq-edge) - Edge gateway and MQTT broker that translates OPC UA, Modbus, EtherNet/IP and S7 data into MQTT.
 - [Ignition Edge](https://inductiveautomation.com/ignition/edge) `Commercial` - Edge editions of the Ignition platform for device connectivity, local HMI and MQTT publishing at the machine.
@@ -393,6 +396,7 @@ _Storing, modeling and simulating plant data._
 - [Digital Twin as a Service](https://github.com/INTO-CPS-Association/DTaaS) - Platform from the INTO-CPS Association for building digital twins from reusable assets, running them and sharing them with other users.
 - [DWSIM](https://sourceforge.net/projects/dwsim/) - Steady-state and dynamic chemical process simulator with a CAPE-OPEN compliant flowsheet editor.
 - [Eclipse Ditto](https://github.com/eclipse-ditto/ditto) - Framework that keeps a digital twin of each device in the cloud and exposes its state through HTTP, WebSocket, MQTT and AMQP APIs.
+- [EMS Simulate](https://github.com/600888/ems_simulate) - Simulator for energy storage and power devices such as PCS, BMS and meters over Modbus, IEC 60870-5-101/104, IEC 61850, DNP3, DL/T 645 and OPC UA.
 - [Factory I/O](https://factoryio.com/) `Commercial` - Simulated 3D factory with conveyors, sensors and actuators that connects to real or simulated PLCs for training and virtual commissioning.
 - [FMPy](https://github.com/CATIA-Systems/FMPy) - Python library to simulate and validate Functional Mock-up Units exported from Modelica, Simulink and other tools.
 - [IDAES](https://github.com/IDAES/idaes-pse) - Python process systems engineering framework for modeling, simulating and optimizing chemical and energy processes.
@@ -461,6 +465,7 @@ _A short set of widely used open source OT security tools. The two lists at the 
 - [Caldera for OT](https://github.com/mitre/caldera-ot) - MITRE Caldera plugins that emulate adversary actions over Modbus, BACnet, DNP3, IEC 61850 and other OT protocols.
 - [Conpot](https://github.com/mushorg/conpot) - Low-interaction ICS honeypot that emulates PLCs over Modbus, S7, BACnet, IPMI and other protocols.
 - [CSET](https://github.com/cisagov/cset) - CISA Cyber Security Evaluation Tool that walks an organization through assessments against IEC 62443, NIST and other standards.
+- [CybICS](https://github.com/CybICS-lab/CybICS) - ICS security training plant with PLC, HMI and physical process that runs in Docker or on a Raspberry Pi board, with guided attack and defense exercises.
 - [GRFICSv3](https://github.com/Fortiphyd/GRFICSv3) - Containerized ICS lab with a 3D chemical plant simulation, PLC, HMI, engineering and attacker machines for security training.
 - [ICS-Security-Tools](https://github.com/ITI/ICS-Security-Tools) - Collection of tools, protocol references, PCAPs and tips for exploring ICS security, from the University of Illinois ITI.
 - [ICSpector](https://github.com/microsoft/ics-forensics-tools) - Microsoft forensics framework that pulls project files and metadata from PLCs to look for anomalous logic.

@@ -55,6 +55,9 @@ sections:
       - name: FreeIOE
         url: https://github.com/freeioe/freeioe
         description: Lua edge computing framework for industrial gateways, with example apps for Modbus, OPC UA, S7, EtherNet/IP, Melsec and Fanuc Focas.
+      - name: Frankenstein Automation Gateway
+        url: https://github.com/vogler75/automation-gateway
+        description: Gateway that connects OPC UA servers, PLC4X devices and MQTT brokers, serves the values over GraphQL, MQTT and OPC UA and logs changes to databases and Kafka.
       - name: HiveMQ Edge
         url: https://github.com/hivemq/hivemq-edge
         description: Edge gateway and MQTT broker that translates OPC UA, Modbus, EtherNet/IP and S7 data into MQTT.

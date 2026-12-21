@@ -70,6 +70,12 @@ sections:
       - name: Modbux
         url: https://github.com/ploxc/modbux
         description: Desktop Modbus client and server simulator for Windows, macOS and Linux over TCP, RTU and RTU over TCP.
+      - name: ModbusLens
+        url: https://github.com/CraftParking/ModbusLens
+        description: Desktop Modbus TCP, RTU and ASCII client with multi-device monitoring, network discovery and diagnostics.
+      - name: Wu.CommTool
+        url: https://github.com/Monika1313/Wu.CommTool
+        description: Windows debugging tool for Modbus RTU and TCP frames, device search and register monitoring, with a built-in MQTT server and client.
   - title: OPC UA
     items:
       - name: open62541
