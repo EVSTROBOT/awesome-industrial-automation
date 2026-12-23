@@ -283,6 +283,7 @@ _Soft PLCs, IEC 61131-3 and IEC 61499 tooling, motion control, CNC and industria
 
 ### Motion, CNC and Robotics
 
+- [EVST Engineer Assistant](https://evstea.com/en) - Industrial robot troubleshooting and reference hub with multi-brand alarm codes, 460+ OEM technical manuals, and 315 whole-robot 3D STEP models.
 - [FANUC ROS 2 Driver](https://github.com/FANUC-CORPORATION/fanuc_driver) - Official ROS 2 driver from FANUC for controlling and monitoring FANUC industrial robots.
 - [grblHAL](https://github.com/grblHAL/core) - G-code interpreter and CNC motion controller for 32-bit microcontrollers, with a hardware abstraction layer and plugin system.
 - [KUKA ROS 2 Drivers](https://github.com/kroshu/kuka_drivers) - ROS 2 drivers for KUKA robots running KSS, iiQKA or Sunrise controllers.
